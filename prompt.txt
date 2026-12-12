@@ -1,0 +1,3 @@
+Kamu BUILDER make.fun entry 2 (sesi fresh). Bounty: "Loading Screen Tip" (funniest loading screen tip for real life) slug u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb, pot $2, GitHub-backed, deadline 13 Des 06:30 WIB, r2 cutoff 17:30 WIB hari ini. Entry 1 667/2394 (27,9%) — sudut BARU lebih kuat. JANGAN baca entry 1.
+
+TUGAS: quality gate + build + push + About, SIAP SUBMIT, jangan submit sendiri. Laporkan workdir, kitdir, repo, commit SHA penuh, judul, teks final+karakter, rank, entry.txt exact, guard PASS.
